@@ -57,7 +57,7 @@ function Weather() {
   };
 
   useEffect(() => {
-    search("saharanpur");
+    search("New Delhi");
   }, []);
 
   return (
